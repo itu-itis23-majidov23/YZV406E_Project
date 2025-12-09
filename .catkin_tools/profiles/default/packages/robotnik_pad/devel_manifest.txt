@@ -1,0 +1,6 @@
+robotnik_pad/robotnik_pad
+/home/catkin_ws/devel/.private/robotnik_pad/share/robotnik_pad/cmake/robotnik_padConfig.cmake /home/catkin_ws/devel/share/robotnik_pad/cmake/robotnik_padConfig.cmake
+/home/catkin_ws/devel/.private/robotnik_pad/share/robotnik_pad/cmake/robotnik_padConfig-version.cmake /home/catkin_ws/devel/share/robotnik_pad/cmake/robotnik_padConfig-version.cmake
+/home/catkin_ws/devel/.private/robotnik_pad/lib/librobotnik_pad.so /home/catkin_ws/devel/lib/librobotnik_pad.so
+/home/catkin_ws/devel/.private/robotnik_pad/lib/pkgconfig/robotnik_pad.pc /home/catkin_ws/devel/lib/pkgconfig/robotnik_pad.pc
+/home/catkin_ws/devel/.private/robotnik_pad/lib/robotnik_pad/robotnik_pad_node /home/catkin_ws/devel/lib/robotnik_pad/robotnik_pad_node

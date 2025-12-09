@@ -1,0 +1,4 @@
+kinova-ros/kinova_bringup
+/home/catkin_ws/devel/.private/kinova_bringup/share/kinova_bringup/cmake/kinova_bringupConfig.cmake /home/catkin_ws/devel/share/kinova_bringup/cmake/kinova_bringupConfig.cmake
+/home/catkin_ws/devel/.private/kinova_bringup/share/kinova_bringup/cmake/kinova_bringupConfig-version.cmake /home/catkin_ws/devel/share/kinova_bringup/cmake/kinova_bringupConfig-version.cmake
+/home/catkin_ws/devel/.private/kinova_bringup/lib/pkgconfig/kinova_bringup.pc /home/catkin_ws/devel/lib/pkgconfig/kinova_bringup.pc

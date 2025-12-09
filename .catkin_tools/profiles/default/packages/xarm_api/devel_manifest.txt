@@ -1,0 +1,12 @@
+trossen/interbotix_ros_core/interbotix_ros_uxarms/xarm_api
+/home/catkin_ws/devel/.private/xarm_api/share/xarm_api/cmake/xarm_apiConfig.cmake /home/catkin_ws/devel/share/xarm_api/cmake/xarm_apiConfig.cmake
+/home/catkin_ws/devel/.private/xarm_api/share/xarm_api/cmake/xarm_apiConfig-version.cmake /home/catkin_ws/devel/share/xarm_api/cmake/xarm_apiConfig-version.cmake
+/home/catkin_ws/devel/.private/xarm_api/lib/libxarm_ros_client.so /home/catkin_ws/devel/lib/libxarm_ros_client.so
+/home/catkin_ws/devel/.private/xarm_api/lib/libxarm_api.so /home/catkin_ws/devel/lib/libxarm_api.so
+/home/catkin_ws/devel/.private/xarm_api/lib/pkgconfig/xarm_api.pc /home/catkin_ws/devel/lib/pkgconfig/xarm_api.pc
+/home/catkin_ws/devel/.private/xarm_api/lib/xarm_api/servo_cart_test /home/catkin_ws/devel/lib/xarm_api/servo_cart_test
+/home/catkin_ws/devel/.private/xarm_api/lib/xarm_api/example1_report_norm_node /home/catkin_ws/devel/lib/xarm_api/example1_report_norm_node
+/home/catkin_ws/devel/.private/xarm_api/lib/xarm_api/test_tool_modbus /home/catkin_ws/devel/lib/xarm_api/test_tool_modbus
+/home/catkin_ws/devel/.private/xarm_api/lib/xarm_api/xarm_driver_node /home/catkin_ws/devel/lib/xarm_api/xarm_driver_node
+/home/catkin_ws/devel/.private/xarm_api/lib/xarm_api/move_test /home/catkin_ws/devel/lib/xarm_api/move_test
+/home/catkin_ws/devel/.private/xarm_api/lib/xarm_api/servo_cartesian_test.py /home/catkin_ws/devel/lib/xarm_api/servo_cartesian_test.py

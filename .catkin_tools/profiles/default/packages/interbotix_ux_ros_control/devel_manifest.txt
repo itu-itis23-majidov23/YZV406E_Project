@@ -1,0 +1,5 @@
+trossen/interbotix_ros_toolboxes/interbotix_ux_toolbox/interbotix_ux_ros_control
+/home/catkin_ws/devel/.private/interbotix_ux_ros_control/share/interbotix_ux_ros_control/cmake/interbotix_ux_ros_controlConfig.cmake /home/catkin_ws/devel/share/interbotix_ux_ros_control/cmake/interbotix_ux_ros_controlConfig.cmake
+/home/catkin_ws/devel/.private/interbotix_ux_ros_control/share/interbotix_ux_ros_control/cmake/interbotix_ux_ros_controlConfig-version.cmake /home/catkin_ws/devel/share/interbotix_ux_ros_control/cmake/interbotix_ux_ros_controlConfig-version.cmake
+/home/catkin_ws/devel/.private/interbotix_ux_ros_control/lib/pkgconfig/interbotix_ux_ros_control.pc /home/catkin_ws/devel/lib/pkgconfig/interbotix_ux_ros_control.pc
+/home/catkin_ws/devel/.private/interbotix_ux_ros_control/lib/interbotix_ux_ros_control/ux_hardware_interface /home/catkin_ws/devel/lib/interbotix_ux_ros_control/ux_hardware_interface

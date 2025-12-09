@@ -1,0 +1,21 @@
+trossen/interbotix_ros_manipulators/interbotix_ros_xsarms/examples/interbotix_xsarm_joy
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/include/interbotix_xsarm_joy/ArmJoy.h /home/catkin_ws/devel/include/interbotix_xsarm_joy/ArmJoy.h
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/roseus/ros/interbotix_xsarm_joy/manifest.l /home/catkin_ws/devel/share/roseus/ros/interbotix_xsarm_joy/manifest.l
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/roseus/ros/interbotix_xsarm_joy/msg/ArmJoy.l /home/catkin_ws/devel/share/roseus/ros/interbotix_xsarm_joy/msg/ArmJoy.l
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/gennodejs/ros/interbotix_xsarm_joy/_index.js /home/catkin_ws/devel/share/gennodejs/ros/interbotix_xsarm_joy/_index.js
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/gennodejs/ros/interbotix_xsarm_joy/msg/ArmJoy.js /home/catkin_ws/devel/share/gennodejs/ros/interbotix_xsarm_joy/msg/ArmJoy.js
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/gennodejs/ros/interbotix_xsarm_joy/msg/_index.js /home/catkin_ws/devel/share/gennodejs/ros/interbotix_xsarm_joy/msg/_index.js
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/common-lisp/ros/interbotix_xsarm_joy/msg/ArmJoy.lisp /home/catkin_ws/devel/share/common-lisp/ros/interbotix_xsarm_joy/msg/ArmJoy.lisp
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/common-lisp/ros/interbotix_xsarm_joy/msg/_package_ArmJoy.lisp /home/catkin_ws/devel/share/common-lisp/ros/interbotix_xsarm_joy/msg/_package_ArmJoy.lisp
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/common-lisp/ros/interbotix_xsarm_joy/msg/_package.lisp /home/catkin_ws/devel/share/common-lisp/ros/interbotix_xsarm_joy/msg/_package.lisp
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/common-lisp/ros/interbotix_xsarm_joy/msg/interbotix_xsarm_joy-msg.asd /home/catkin_ws/devel/share/common-lisp/ros/interbotix_xsarm_joy/msg/interbotix_xsarm_joy-msg.asd
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joy-msg-paths.cmake /home/catkin_ws/devel/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joy-msg-paths.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joyConfig-version.cmake /home/catkin_ws/devel/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joyConfig-version.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joyConfig.cmake /home/catkin_ws/devel/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joyConfig.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joy-msg-extras.cmake /home/catkin_ws/devel/share/interbotix_xsarm_joy/cmake/interbotix_xsarm_joy-msg-extras.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/lib/pkgconfig/interbotix_xsarm_joy.pc /home/catkin_ws/devel/lib/pkgconfig/interbotix_xsarm_joy.pc
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/lib/interbotix_xsarm_joy/xsarm_joy /home/catkin_ws/devel/lib/interbotix_xsarm_joy/xsarm_joy
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/lib/interbotix_xsarm_joy/xsarm_robot /home/catkin_ws/devel/lib/interbotix_xsarm_joy/xsarm_robot
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/lib/python3/dist-packages/interbotix_xsarm_joy/__init__.py /home/catkin_ws/devel/lib/python3/dist-packages/interbotix_xsarm_joy/__init__.py
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/lib/python3/dist-packages/interbotix_xsarm_joy/msg/__init__.py /home/catkin_ws/devel/lib/python3/dist-packages/interbotix_xsarm_joy/msg/__init__.py
+/home/catkin_ws/devel/.private/interbotix_xsarm_joy/lib/python3/dist-packages/interbotix_xsarm_joy/msg/_ArmJoy.py /home/catkin_ws/devel/lib/python3/dist-packages/interbotix_xsarm_joy/msg/_ArmJoy.py

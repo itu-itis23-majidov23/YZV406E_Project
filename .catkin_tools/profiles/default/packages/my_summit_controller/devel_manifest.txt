@@ -1,0 +1,4 @@
+my_summit_controller
+/home/catkin_ws/devel/.private/my_summit_controller/share/my_summit_controller/cmake/my_summit_controllerConfig-version.cmake /home/catkin_ws/devel/share/my_summit_controller/cmake/my_summit_controllerConfig-version.cmake
+/home/catkin_ws/devel/.private/my_summit_controller/share/my_summit_controller/cmake/my_summit_controllerConfig.cmake /home/catkin_ws/devel/share/my_summit_controller/cmake/my_summit_controllerConfig.cmake
+/home/catkin_ws/devel/.private/my_summit_controller/lib/pkgconfig/my_summit_controller.pc /home/catkin_ws/devel/lib/pkgconfig/my_summit_controller.pc

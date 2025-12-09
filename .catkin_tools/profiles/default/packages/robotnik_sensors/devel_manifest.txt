@@ -1,0 +1,4 @@
+robotnik_sensors
+/home/catkin_ws/devel/.private/robotnik_sensors/share/robotnik_sensors/cmake/robotnik_sensorsConfig-version.cmake /home/catkin_ws/devel/share/robotnik_sensors/cmake/robotnik_sensorsConfig-version.cmake
+/home/catkin_ws/devel/.private/robotnik_sensors/share/robotnik_sensors/cmake/robotnik_sensorsConfig.cmake /home/catkin_ws/devel/share/robotnik_sensors/cmake/robotnik_sensorsConfig.cmake
+/home/catkin_ws/devel/.private/robotnik_sensors/lib/pkgconfig/robotnik_sensors.pc /home/catkin_ws/devel/lib/pkgconfig/robotnik_sensors.pc

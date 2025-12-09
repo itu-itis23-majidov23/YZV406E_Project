@@ -1,0 +1,4 @@
+trossen/interbotix_ros_manipulators/interbotix_ros_xsarms/interbotix_xsarm_moveit
+/home/catkin_ws/devel/.private/interbotix_xsarm_moveit/share/interbotix_xsarm_moveit/cmake/interbotix_xsarm_moveitConfig-version.cmake /home/catkin_ws/devel/share/interbotix_xsarm_moveit/cmake/interbotix_xsarm_moveitConfig-version.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_moveit/share/interbotix_xsarm_moveit/cmake/interbotix_xsarm_moveitConfig.cmake /home/catkin_ws/devel/share/interbotix_xsarm_moveit/cmake/interbotix_xsarm_moveitConfig.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_moveit/lib/pkgconfig/interbotix_xsarm_moveit.pc /home/catkin_ws/devel/lib/pkgconfig/interbotix_xsarm_moveit.pc

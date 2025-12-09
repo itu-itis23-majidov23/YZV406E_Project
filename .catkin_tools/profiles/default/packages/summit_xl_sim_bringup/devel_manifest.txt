@@ -1,0 +1,4 @@
+summit_xl_sim/summit_xl_sim_bringup
+/home/catkin_ws/devel/.private/summit_xl_sim_bringup/share/summit_xl_sim_bringup/cmake/summit_xl_sim_bringupConfig-version.cmake /home/catkin_ws/devel/share/summit_xl_sim_bringup/cmake/summit_xl_sim_bringupConfig-version.cmake
+/home/catkin_ws/devel/.private/summit_xl_sim_bringup/share/summit_xl_sim_bringup/cmake/summit_xl_sim_bringupConfig.cmake /home/catkin_ws/devel/share/summit_xl_sim_bringup/cmake/summit_xl_sim_bringupConfig.cmake
+/home/catkin_ws/devel/.private/summit_xl_sim_bringup/lib/pkgconfig/summit_xl_sim_bringup.pc /home/catkin_ws/devel/lib/pkgconfig/summit_xl_sim_bringup.pc

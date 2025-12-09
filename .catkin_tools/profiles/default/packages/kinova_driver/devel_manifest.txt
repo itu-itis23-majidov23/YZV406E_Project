@@ -1,0 +1,12 @@
+kinova-ros/kinova_driver
+/home/catkin_ws/devel/.private/kinova_driver/share/kinova_driver/cmake/kinova_driverConfig.cmake /home/catkin_ws/devel/share/kinova_driver/cmake/kinova_driverConfig.cmake
+/home/catkin_ws/devel/.private/kinova_driver/share/kinova_driver/cmake/kinova_driverConfig-version.cmake /home/catkin_ws/devel/share/kinova_driver/cmake/kinova_driverConfig-version.cmake
+/home/catkin_ws/devel/.private/kinova_driver/lib/libkinova_driver.so /home/catkin_ws/devel/lib/libkinova_driver.so
+/home/catkin_ws/devel/.private/kinova_driver/lib/pkgconfig/kinova_driver.pc /home/catkin_ws/devel/lib/pkgconfig/kinova_driver.pc
+/home/catkin_ws/devel/.private/kinova_driver/lib/kinova_driver/kinova_interactive_control /home/catkin_ws/devel/lib/kinova_driver/kinova_interactive_control
+/home/catkin_ws/devel/.private/kinova_driver/lib/kinova_driver/joint_trajectory_action_server /home/catkin_ws/devel/lib/kinova_driver/joint_trajectory_action_server
+/home/catkin_ws/devel/.private/kinova_driver/lib/kinova_driver/kinova_tf_updater /home/catkin_ws/devel/lib/kinova_driver/kinova_tf_updater
+/home/catkin_ws/devel/.private/kinova_driver/lib/kinova_driver/gripper_command_action_server /home/catkin_ws/devel/lib/kinova_driver/gripper_command_action_server
+/home/catkin_ws/devel/.private/kinova_driver/lib/kinova_driver/kinova_arm_driver /home/catkin_ws/devel/lib/kinova_driver/kinova_arm_driver
+/home/catkin_ws/devel/.private/kinova_driver/lib/python3/dist-packages/kinova_driver/__init__.py /home/catkin_ws/devel/lib/python3/dist-packages/kinova_driver/__init__.py
+/home/catkin_ws/devel/.private/kinova_driver/lib/python3/dist-packages/kinova_driver/cfg/__init__.py /home/catkin_ws/devel/lib/python3/dist-packages/kinova_driver/cfg/__init__.py

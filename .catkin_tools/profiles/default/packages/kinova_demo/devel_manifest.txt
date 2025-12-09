@@ -1,0 +1,5 @@
+kinova-ros/kinova_demo
+/home/catkin_ws/devel/.private/kinova_demo/share/kinova_demo/cmake/kinova_demoConfig-version.cmake /home/catkin_ws/devel/share/kinova_demo/cmake/kinova_demoConfig-version.cmake
+/home/catkin_ws/devel/.private/kinova_demo/share/kinova_demo/cmake/kinova_demoConfig.cmake /home/catkin_ws/devel/share/kinova_demo/cmake/kinova_demoConfig.cmake
+/home/catkin_ws/devel/.private/kinova_demo/lib/pkgconfig/kinova_demo.pc /home/catkin_ws/devel/lib/pkgconfig/kinova_demo.pc
+/home/catkin_ws/devel/.private/kinova_demo/lib/python3/dist-packages/kinova_demo/__init__.py /home/catkin_ws/devel/lib/python3/dist-packages/kinova_demo/__init__.py

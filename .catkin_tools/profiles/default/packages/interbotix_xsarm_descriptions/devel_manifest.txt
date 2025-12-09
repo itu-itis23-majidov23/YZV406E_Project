@@ -1,0 +1,4 @@
+trossen/interbotix_ros_manipulators/interbotix_ros_xsarms/interbotix_xsarm_descriptions
+/home/catkin_ws/devel/.private/interbotix_xsarm_descriptions/share/interbotix_xsarm_descriptions/cmake/interbotix_xsarm_descriptionsConfig.cmake /home/catkin_ws/devel/share/interbotix_xsarm_descriptions/cmake/interbotix_xsarm_descriptionsConfig.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_descriptions/share/interbotix_xsarm_descriptions/cmake/interbotix_xsarm_descriptionsConfig-version.cmake /home/catkin_ws/devel/share/interbotix_xsarm_descriptions/cmake/interbotix_xsarm_descriptionsConfig-version.cmake
+/home/catkin_ws/devel/.private/interbotix_xsarm_descriptions/lib/pkgconfig/interbotix_xsarm_descriptions.pc /home/catkin_ws/devel/lib/pkgconfig/interbotix_xsarm_descriptions.pc

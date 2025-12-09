@@ -1,0 +1,4 @@
+summit_xl_common/summit_xl_description
+/home/catkin_ws/devel/.private/summit_xl_description/share/summit_xl_description/cmake/summit_xl_descriptionConfig-version.cmake /home/catkin_ws/devel/share/summit_xl_description/cmake/summit_xl_descriptionConfig-version.cmake
+/home/catkin_ws/devel/.private/summit_xl_description/share/summit_xl_description/cmake/summit_xl_descriptionConfig.cmake /home/catkin_ws/devel/share/summit_xl_description/cmake/summit_xl_descriptionConfig.cmake
+/home/catkin_ws/devel/.private/summit_xl_description/lib/pkgconfig/summit_xl_description.pc /home/catkin_ws/devel/lib/pkgconfig/summit_xl_description.pc
